@@ -3,17 +3,15 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <!-- TODO 01: Thay tên và mô tả ngắn hiển thị trên tab/kết quả tìm kiếm. -->
-    <title>[Your Name] | About</title>
-    <meta name="description" content="Personal academic website of [Your Name]. Research interests, publications, and contact information.">
+    <title>Duc Manh Do | About</title>
+    <meta name="description" content="Duc Manh Do — master’s student at VNU-UET and research assistant at CAIR, VinUniversity. Research in SLAM, robotic mapping, and 3D reconstruction for colonoscopy.">
     <link rel="stylesheet" href="assets/css/style.css">
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
     <header class="site-header">
       <div class="header-inner">
-        <!-- TODO 02: Tên trên thanh điều hướng. -->
-        <a class="brand" href="index.html">[Your Name]</a>
+        <a class="brand" href="index.html">Duc Manh Do</a>
         <nav aria-label="Main navigation">
           <a href="#about" aria-current="page">About</a>
           <a href="#publications">Publications</a>
@@ -25,58 +23,95 @@
     <main id="main-content" class="page-shell">
       <section id="about" class="profile" aria-labelledby="profile-name">
         <div class="profile-copy">
-          <!-- TODO 03: Tên, vai trò và đơn vị công tác/học tập. -->
-          <h1 id="profile-name">[Your Name]</h1>
-          <p class="profile-role">[Your current role / academic position]</p>
-          <p class="profile-affiliation">[Department / Laboratory] · [University / Organization]</p>
+          <h1 id="profile-name">Duc Manh Do</h1>
+          <p class="profile-role">Master’s Student · Research Assistant</p>
+          <p class="profile-affiliation">VNU University of Engineering and Technology · CAIR, VinUniversity</p>
 
-          <!-- TODO 04: Viết lại tiểu sử bằng thông tin của bạn. -->
           <div class="biography">
-            <p>I am [your current position] at [your institution]. My work focuses on [your main research area], with an interest in [the problems you aim to solve].</p>
-            <p>I received my [degree] in [field of study] from [university] in [year]. During my studies, I worked on [your thesis topic or a relevant project].</p>
-            <p>Currently, I am exploring [your current research or professional goals]. I am interested in collaborating on [topics or types of projects].</p>
+            <p>I am a master’s student in Electronic Engineering at VNU University of Engineering and Technology (VNU-UET), Vietnam, and a research assistant at the Center of AI Research (CAIR), VinUniversity. I work on simultaneous localization and mapping (SLAM) and 3D mapping for robots, with applications to UAVs, mobile robots, and colonoscopy.</p>
+            <p>At CAIR, I have worked with Asst. Prof. Mai Thanh Thai since 2025 on online and dynamic 3D Gaussian splatting for colon reconstruction, as well as surveying and benchmarking monocular visual SLAM for colonoscopy. My master’s thesis focuses on active SLAM for colonoscopy, with graduation expected in June 2027.</p>
+            <p>Since 2022, I have also been a research assistant in the Department of Robotics Engineering at VNU-UET, supervised by Assoc. Prof. Xiem HoangVan. My work includes LiDAR-inertial-encoder fusion for mobile robots and LiDAR-based UAV exploration. I received my B.Eng. in Robotics Engineering from VNU-UET in December 2024, graduating as the major valedictorian.</p>
           </div>
 
-          <!-- TODO 05: Khi có URL thật, thay từng span bằng thẻ a theo README. -->
-          <div class="profile-links" aria-label="Profile links to be added">
-            <span class="pending-link">[Email]</span>
-            <span class="pending-link">[Google Scholar]</span>
-            <span class="pending-link">[GitHub]</span>
-            <span class="pending-link">[Curriculum vitae]</span>
+          <!-- Nguồn: CV. TODO: Thêm GitHub cá nhân khi có URL đúng; không dùng URL website sai trong CV. -->
+          <div class="profile-links" aria-label="Profile links">
+            <a href="mailto:ddmanh99@gmail.com">Email</a>
+            <a href="https://scholar.google.com/citations?user=Hj01OC4AAAAJ&amp;hl=en">Google Scholar</a>
+            <a href="assets/files/CV_Do_Duc_Manh.pdf">Curriculum vitae</a>
           </div>
         </div>
         <figure class="portrait">
           <!-- TODO 06: Đặt ảnh trong assets/images/ rồi thay src và alt. -->
           <img src="assets/images/profile-placeholder.svg" alt="Placeholder for your portrait" width="480" height="560">
-          <figcaption>[Your city, country]</figcaption>
+          <figcaption>Hanoi, Vietnam</figcaption>
         </figure>
       </section>
 
       <section id="research" class="content-section" aria-labelledby="research-title">
         <h2 id="research-title">Research Interests</h2>
-        <!-- TODO 07: Đoạn tóm tắt và 3–5 chủ đề nghiên cứu của bạn. -->
-        <p>My research interests lie in [your broad research area]. I focus on [specific problems or methods] and their applications to [your application domain].</p>
+        <p>My research focuses on SLAM and 3D reconstruction for autonomous robots and colonoscopy. I study sensor fusion and exploration for UAVs and mobile robots, together with monocular visual SLAM and Gaussian-splatting methods for reconstructing colon scenes.</p>
         <ul class="research-topics">
-          <li>[Research topic 1]</li>
-          <li>[Research topic 2]</li>
-          <li>[Research topic 3]</li>
+          <li>Visual SLAM and active SLAM</li>
+          <li>LiDAR-based mapping and exploration</li>
+          <li>Multisensor fusion</li>
+          <li>3D Gaussian splatting for colonoscopy</li>
         </ul>
       </section>
 
       <section id="publications" class="content-section" aria-labelledby="publications-title">
         <h2 id="publications-title">Selected Publications</h2>
-        <!-- TODO 08: Nhân bản article cho mỗi công trình; xóa nếu chưa có. -->
+        <!-- Thông tin và trạng thái công trình được chép từ CV; giữ nguyên cách ghi tên tác giả. -->
         <article class="publication">
-          <div class="publication-year">[Year]</div>
+          <div class="publication-year">2026</div>
           <div>
-            <h3>[Title of your publication]</h3>
-            <p class="publication-authors">[Author 1], <strong>[Your Name]</strong>, [Author 3]</p>
-            <p class="publication-venue">[Journal or conference name]</p>
+            <h3>Lightweight Path-Aware Frontier Re-ranking for LiDAR-Based UAV Exploration</h3>
+            <p class="publication-authors"><strong>D. M. Do</strong>, T. N. Canh, N. M. Do, M. T. Thai, X. HoangVan</p>
+            <p class="publication-venue">RIVF International Conference on Computing and Communication Technologies (RIVF) · Accepted</p>
             <div class="publication-links">
-              <!-- Thay span bằng a khi có đường dẫn Paper / Code / Project thật. -->
-              <span class="pending-link">[Paper]</span>
-              <span class="pending-link">[Code]</span>
-              <span class="pending-link">[Project]</span>
+              <a href="https://arxiv.org/abs/2611.09561">arXiv</a>
+            </div>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-year">2026</div>
+          <div>
+            <h3>Surface-Structured Deformation Graphs for Dynamic 3D Gaussian Splatting in Colonoscopy</h3>
+            <p class="publication-authors">V. B. Nguyen, <strong>D. M. Do</strong>, X. HoangVan, T. N. Canh</p>
+            <p class="publication-venue">Under review · Preprint</p>
+            <div class="publication-links">
+              <a href="https://arxiv.org/abs/2612.11546">arXiv</a>
+              <a href="https://github.com/pairs-lab/colonGS">Code</a>
+              <a href="https://thanhnguyencanh.github.io/colon-graph/">Project</a>
+            </div>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-year">2026</div>
+          <div>
+            <h3>Decoupled Appearance Learning for Online Gaussian Splatting in Colonoscopy</h3>
+            <p class="publication-authors"><strong>D. M. Do</strong>, V. B. Nguyen, Q. B. Nguyen, T. N. Canh, M. T. Thai, X. HoangVan</p>
+            <p class="publication-venue">Under review</p>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-year">2026</div>
+          <div>
+            <h3>Monocular vSLAM for Colonoscopy: Recent Advances, Benchmarking, and Future Perspectives</h3>
+            <p class="publication-authors"><strong>D. M. Do</strong>, V. B. Nguyen, T. N. Canh, M. T. Thai, X. HoangVan</p>
+            <p class="publication-venue">Under review</p>
+            <div class="publication-links">
+              <a href="https://thanhnguyencanh.github.io/MonovSLAM4Colon/">Project</a>
+            </div>
+          </div>
+        </article>
+        <article class="publication">
+          <div class="publication-year">2024</div>
+          <div>
+            <h3>Fusion LiDAR-Inertial-Encoder data for High-Accuracy SLAM</h3>
+            <p class="publication-authors"><strong>M. D. Duc</strong>, T. N. Canh, M. DoNgoc, X. HoangVan</p>
+            <p class="publication-venue">International Conference on Mechatronic, Automobile, and Environment Engineering (ICMAEE)</p>
+            <div class="publication-links">
+              <a href="https://arxiv.org/abs/2407.11870">arXiv</a>
             </div>
           </div>
         </article>
@@ -84,28 +119,27 @@
 
       <section id="awards" class="content-section" aria-labelledby="awards-title">
         <h2 id="awards-title">Awards &amp; Professional Activities</h2>
-        <!-- TODO 09: Chỉ giữ các mục phù hợp với thành tích thực tế. -->
         <ul class="activities">
-          <li><strong>[Year]</strong> — [Award name], [Awarding organization].</li>
-          <li><strong>[Year]</strong> — [Professional activity or academic service], [Organization].</li>
+          <li><strong>2024</strong> — Major Valedictorian, B.Eng. in Robotics Engineering, VNU-UET (GPA: 3.70/4.00).</li>
+          <li><strong>2024</strong> — Best Student Thesis Award, VNU-UET (thesis score: 9.4/10).</li>
+          <li><strong>2025–present</strong> — Research Assistant, Center of AI Research (CAIR), VinUniversity.</li>
+          <li><strong>2022–present</strong> — Research Assistant, Department of Robotics Engineering, VNU-UET.</li>
         </ul>
       </section>
 
       <section id="contact" class="content-section contact" aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
         <p>For research collaboration or questions about my work, please get in touch.</p>
-        <!-- TODO 10: Email và địa chỉ; xem cách tạo mailto trong README. -->
         <div class="contact-details">
-          <p><span class="contact-label">Email</span> <span>[your-email@example.com]</span></p>
-          <p><span class="contact-label">Address</span> <span>[Department, Institution, City, Country]</span></p>
+          <p><span class="contact-label">Email</span> <a href="mailto:ddmanh99@gmail.com">ddmanh99@gmail.com</a></p>
+          <p><span class="contact-label">Address</span> <span>VNU University of Engineering and Technology, Hanoi, Vietnam</span></p>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
       <div class="footer-inner">
-        <!-- TODO 11: Tên và năm bản quyền. -->
-        <p>© 2026 [Your Name]</p>
+        <p>© 2026 Duc Manh Do</p>
         <a href="#about">Back to top</a>
       </div>
     </footer>
