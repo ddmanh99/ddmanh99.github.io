@@ -1,9 +1,3 @@
-# Trang About — Duc Manh Do
-
-Website tĩnh cho GitHub Pages, dùng HTML và CSS, không cần cài thư viện hoặc build.
-Giao diện tham khảo https://thanhnguyencanh.github.io/index.html.
-Không có mục Recent News hoặc Scholarships & Fellowships.
-
 ## Nội dung đã điền
 
 Tiểu sử, hướng nghiên cứu, 5 công trình, giải thưởng, hoạt động nghiên cứu,
