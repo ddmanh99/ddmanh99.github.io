@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- TODO 01: Thay tên và mô tả ngắn hiển thị trên tab/kết quả tìm kiếm. -->
+    <title>[Your Name] | About</title>
+    <meta name="description" content="Personal academic website of [Your Name]. Research interests, publications, and contact information.">
+    <link rel="stylesheet" href="assets/css/style.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <!-- TODO 02: Tên trên thanh điều hướng. -->
+        <a class="brand" href="index.html">[Your Name]</a>
+        <nav aria-label="Main navigation">
+          <a href="#about" aria-current="page">About</a>
+          <a href="#publications">Publications</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main-content" class="page-shell">
+      <section id="about" class="profile" aria-labelledby="profile-name">
+        <div class="profile-copy">
+          <!-- TODO 03: Tên, vai trò và đơn vị công tác/học tập. -->
+          <h1 id="profile-name">[Your Name]</h1>
+          <p class="profile-role">[Your current role / academic position]</p>
+          <p class="profile-affiliation">[Department / Laboratory] · [University / Organization]</p>
+
+          <!-- TODO 04: Viết lại tiểu sử bằng thông tin của bạn. -->
+          <div class="biography">
+            <p>I am [your current position] at [your institution]. My work focuses on [your main research area], with an interest in [the problems you aim to solve].</p>
+            <p>I received my [degree] in [field of study] from [university] in [year]. During my studies, I worked on [your thesis topic or a relevant project].</p>
+            <p>Currently, I am exploring [your current research or professional goals]. I am interested in collaborating on [topics or types of projects].</p>
+          </div>
+
+          <!-- TODO 05: Khi có URL thật, thay từng span bằng thẻ a theo README. -->
+          <div class="profile-links" aria-label="Profile links to be added">
+            <span class="pending-link">[Email]</span>
+            <span class="pending-link">[Google Scholar]</span>
+            <span class="pending-link">[GitHub]</span>
+            <span class="pending-link">[Curriculum vitae]</span>
+          </div>
+        </div>
+        <figure class="portrait">
+          <!-- TODO 06: Đặt ảnh trong assets/images/ rồi thay src và alt. -->
+          <img src="assets/images/profile-placeholder.svg" alt="Placeholder for your portrait" width="480" height="560">
+          <figcaption>[Your city, country]</figcaption>
+        </figure>
+      </section>
+
+      <section id="research" class="content-section" aria-labelledby="research-title">
+        <h2 id="research-title">Research Interests</h2>
+        <!-- TODO 07: Đoạn tóm tắt và 3–5 chủ đề nghiên cứu của bạn. -->
+        <p>My research interests lie in [your broad research area]. I focus on [specific problems or methods] and their applications to [your application domain].</p>
+        <ul class="research-topics">
+          <li>[Research topic 1]</li>
+          <li>[Research topic 2]</li>
+          <li>[Research topic 3]</li>
+        </ul>
+      </section>
+
+      <section id="publications" class="content-section" aria-labelledby="publications-title">
+        <h2 id="publications-title">Selected Publications</h2>
+        <!-- TODO 08: Nhân bản article cho mỗi công trình; xóa nếu chưa có. -->
+        <article class="publication">
+          <div class="publication-year">[Year]</div>
+          <div>
+            <h3>[Title of your publication]</h3>
+            <p class="publication-authors">[Author 1], <strong>[Your Name]</strong>, [Author 3]</p>
+            <p class="publication-venue">[Journal or conference name]</p>
+            <div class="publication-links">
+              <!-- Thay span bằng a khi có đường dẫn Paper / Code / Project thật. -->
+              <span class="pending-link">[Paper]</span>
+              <span class="pending-link">[Code]</span>
+              <span class="pending-link">[Project]</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <section id="awards" class="content-section" aria-labelledby="awards-title">
+        <h2 id="awards-title">Awards &amp; Professional Activities</h2>
+        <!-- TODO 09: Chỉ giữ các mục phù hợp với thành tích thực tế. -->
+        <ul class="activities">
+          <li><strong>[Year]</strong> — [Award name], [Awarding organization].</li>
+          <li><strong>[Year]</strong> — [Professional activity or academic service], [Organization].</li>
+        </ul>
+      </section>
+
+      <section id="contact" class="content-section contact" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p>For research collaboration or questions about my work, please get in touch.</p>
+        <!-- TODO 10: Email và địa chỉ; xem cách tạo mailto trong README. -->
+        <div class="contact-details">
+          <p><span class="contact-label">Email</span> <span>[your-email@example.com]</span></p>
+          <p><span class="contact-label">Address</span> <span>[Department, Institution, City, Country]</span></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <!-- TODO 11: Tên và năm bản quyền. -->
+        <p>© 2026 [Your Name]</p>
+        <a href="#about">Back to top</a>
+      </div>
+    </footer>
+  </body>
+</html>

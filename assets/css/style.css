@@ -1,0 +1,83 @@
+/* Đổi màu liên kết và chiều rộng trang tại đây. */
+:root {
+  color-scheme: light;
+  --accent: #0076c8;
+  --accent-hover: #00538e;
+  --text: #272b30;
+  --muted: #606873;
+  --border: #dfe5eb;
+  --page-width: 1000px;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 100px; }
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 1rem;
+  line-height: 1.75;
+  overflow-wrap: anywhere;
+}
+a { color: var(--accent); text-decoration: none; text-underline-offset: 4px; }
+a:hover { color: var(--accent-hover); text-decoration: underline; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 5px; }
+h1, h2, h3 { color: #171b20; line-height: 1.25; }
+h1 { margin: 0 0 12px; font-size: clamp(2.1rem, 5vw, 2.75rem); font-weight: 400; letter-spacing: -0.035em; }
+h2 { margin: 0 0 22px; font-size: clamp(1.5rem, 3.5vw, 1.85rem); font-weight: 400; letter-spacing: -0.025em; }
+h3 { margin: 0 0 8px; font-size: 1.125rem; font-weight: 600; }
+p { margin: 0 0 17px; }
+strong { font-weight: 600; }
+.skip-link { position: fixed; left: 16px; top: -100px; z-index: 10; padding: 8px 16px; background: #fff; }
+.skip-link:focus { top: 12px; }
+.site-header { position: sticky; top: 0; z-index: 5; background: #fff; border-bottom: 1px solid #b8d5e9; }
+.header-inner, .page-shell, .footer-inner { width: min(var(--page-width), calc(100% - 64px)); margin-inline: auto; }
+.header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 72px; }
+.brand { color: #171b20; font-size: 1.1rem; font-weight: 600; }
+nav { display: flex; gap: 26px; flex-wrap: wrap; }
+nav a { color: var(--text); font-size: 0.9375rem; padding: 20px 0; }
+nav a[aria-current] { color: var(--accent); }
+.page-shell { padding-block: 60px 76px; }
+.profile { display: grid; grid-template-columns: minmax(0, 1fr) 240px; gap: 64px; align-items: start; }
+.profile-role { margin-bottom: 3px; font-size: 1.0625rem; }
+.profile-affiliation { color: var(--muted); margin-bottom: 26px; font-size: 0.9375rem; }
+.profile-links, .publication-links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+.profile-links { margin-top: 24px; }
+.pending-link { color: var(--muted); font-size: 0.9375rem; }
+.portrait { margin: 4px 0 0; }
+.portrait img { display: block; width: 100%; height: auto; border-radius: 4px; background: #f1f5f8; }
+.portrait figcaption { margin-top: 10px; color: var(--muted); text-align: center; font-size: 0.875rem; }
+.content-section { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--border); }
+.research-topics { display: flex; flex-wrap: wrap; gap: 8px 38px; padding-left: 20px; margin-bottom: 0; }
+.research-topics li::marker { color: var(--accent); }
+.publication { display: grid; grid-template-columns: 70px minmax(0, 1fr); gap: 24px; padding-block: 10px; }
+.publication + .publication { border-top: 1px solid var(--border); margin-top: 20px; padding-top: 24px; }
+.publication-year { color: var(--muted); font-size: 0.9375rem; }
+.publication-authors { margin-bottom: 3px; }
+.publication-venue { color: var(--muted); font-style: italic; margin-bottom: 8px; }
+.activities { padding-left: 20px; margin-bottom: 0; }
+.activities li + li { margin-top: 12px; }
+.contact-details { margin-top: 24px; }
+.contact-details p { display: grid; grid-template-columns: 80px minmax(0, 1fr); gap: 16px; margin-bottom: 8px; }
+.contact-label { color: var(--muted); }
+.site-footer { border-top: 1px solid var(--border); background: #f8fafc; }
+.footer-inner { display: flex; justify-content: space-between; gap: 24px; padding-block: 22px; font-size: 0.875rem; color: var(--muted); }
+.footer-inner p { margin: 0; }
+
+@media (max-width: 720px) {
+  .header-inner, .page-shell, .footer-inner { width: calc(100% - 40px); }
+  .header-inner { flex-wrap: wrap; gap: 0 20px; padding-top: 12px; }
+  nav { gap: 20px; }
+  nav a { padding-block: 12px; }
+  .page-shell { padding-block: 34px 48px; }
+  .profile { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .portrait { grid-row: 1; width: min(180px, 100%); }
+  .content-section { margin-top: 36px; }
+  .publication { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .research-topics { display: block; }
+  .research-topics li + li { margin-top: 6px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
