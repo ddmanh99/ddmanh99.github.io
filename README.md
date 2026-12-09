@@ -37,3 +37,15 @@ Repository tên khác thường dùng URL `https://USERNAME.github.io/TEN_REPOSI
 Các đường dẫn tài nguyên trong trang dùng đường dẫn tương đối để hỗ trợ cả hai dạng.
 
 Trước khi đăng công khai: kiểm tra email/CV và mở trang ở màn hình điện thoại.
+
+## Ảnh minh họa bài báo
+
+Đã thêm ảnh nhỏ bên trái mỗi bài báo. Xem [hướng dẫn thêm ảnh](assets/images/publications/README.md) để thay 5 ảnh giữ chỗ bằng JPG/PNG/WebP của bạn.
+
+## Chế độ EN / VI
+
+Nút EN / VI nằm trên thanh điều hướng. Mặc định là tiếng Anh; lựa chọn được lưu trên trình duyệt.
+Sửa nội dung tiếng Anh trong `index.html`; sửa bản dịch tiếng Việt tương ứng trong `assets/js/language.js` (đối tượng `vietnamese`).
+Thuộc tính `data-i18n` nối nội dung HTML với bản dịch. Khi thêm đoạn mới, gắn khóa mới và thêm bản dịch cùng khóa.
+Tên bài báo, tên hội nghị và tên tác giả giữ nguyên để thuận tiện tra cứu. File CV vẫn là bản PDF bạn cung cấp.
+Nếu JavaScript bị tắt, nội dung tiếng Anh vẫn hiển thị bình thường.

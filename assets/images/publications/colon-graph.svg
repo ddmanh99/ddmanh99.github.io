@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300">
+  <rect width="480" height="300" rx="8" fill="#f1f5f8"/>
+  <g fill="none" stroke="#a0b4c3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="204" y="65" width="72" height="58" rx="5"/>
+    <circle cx="225" cy="84" r="6"/>
+    <path d="m208 116 20-21 16 16 13-12 15 17"/>
+  </g>
+  <text x="240" y="177" text-anchor="middle" fill="#425b6d" font-family="Arial, sans-serif" font-size="22">Colon Graph</text>
+  <text x="240" y="213" text-anchor="middle" fill="#606873" font-family="Arial, sans-serif" font-size="18">Publication image</text>
+</svg>
