@@ -18,9 +18,9 @@ Có thể dùng tiện ích Live Server trong VS Code.
 
 ## Những chỗ còn cần bạn bổ sung
 
-- **Ảnh chân dung:** chép ảnh vào `assets/images/`, thay `src` và `alt` tại `TODO 06` trong `index.html`. Đổi width/height theo kích thước thật của ảnh.
-- **GitHub cá nhân:** CV chỉ có URL website cá nhân (bạn cho biết đang sai), không có URL hồ sơ GitHub. Khi có URL đúng, thêm vào khối `profile-links`, ví dụ `<a href="https://github.com/USERNAME">GitHub</a>`.
-- **Website cá nhân trong PDF:** tự sửa file CV gốc, rồi thay `assets/files/CV_Do_Duc_Manh.pdf`. Bản PDF hiện tại được giữ nguyên. URL website sai không được đưa vào HTML; các URL Project của bài báo vẫn giữ theo CV.
+- **Ảnh chân dung:** đã dùng `assets/images/4x6.jpg`. Muốn đổi ảnh, thay `src`, `alt` và kích thước trong thẻ `<img>` ở phần About.
+- **GitHub cá nhân:** CV có URL website `https://ddmanh99.github.io/`, chưa có URL hồ sơ GitHub. Khi có URL đúng, thêm vào khối `profile-links`, ví dụ `<a href="https://github.com/USERNAME">GitHub</a>`.
+- **Website cá nhân:** CV mới đã sửa đúng URL `https://ddmanh99.github.io/`. Trang dùng URL này trong thẻ canonical. Liên kết Curriculum vitae trỏ trực tiếp đến PDF mới; không cần đổi đường dẫn khi thay PDF cùng tên.
 - **Cập nhật công trình:** sửa tên, tác giả, trạng thái và URL trong các khối `<article class="publication">`. Nhân bản khối này khi thêm công trình; chỉ thêm liên kết Paper/Code khi có URL thật.
 
 Tên, vai trò và tiểu sử nằm trong phần `id="about"`; hướng nghiên cứu tại `id="research"`;
@@ -42,4 +42,4 @@ Repository tên `USERNAME.github.io` thường dùng URL `https://USERNAME.githu
 Repository tên khác thường dùng URL `https://USERNAME.github.io/TEN_REPOSITORY/`.
 Các đường dẫn tài nguyên trong trang dùng đường dẫn tương đối để hỗ trợ cả hai dạng.
 
-Trước khi đăng công khai: thêm ảnh chân dung, sửa URL website trong PDF, kiểm tra email/CV và mở trang ở màn hình điện thoại.
+Trước khi đăng công khai: kiểm tra email/CV và mở trang ở màn hình điện thoại.
