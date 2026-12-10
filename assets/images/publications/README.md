@@ -22,5 +22,9 @@ Nên dùng ảnh ngang khoảng 800 × 500 px, dưới 1 MB. Ảnh khác tỷ l�
 
 - `decoupled-appearance.png`, `monocular-vslam.png`, `uav-exploration.png`: ảnh PNG gốc được giữ nguyên.
 - Trang hiển thị các bản `.webp` cùng tên đã giảm kích thước để tải nhanh; bấm vào ảnh nhỏ để mở PNG gốc trong tab mới.
-- Hai bài `colon-graph` và `lidar-fusion` vẫn dùng ảnh SVG giữ chỗ.
+- Bài `colon-graph` vẫn dùng ảnh SVG giữ chỗ. Bài `lidar-fusion` đã dùng ảnh thật, với bản WebP nén không mất dữ liệu và liên kết mở PNG gốc.
 - Nếu thay PNG gốc, cần tạo lại WebP tương ứng để ảnh nhỏ cũng cập nhật.
+
+## Colon Graph
+
+Đã thêm `colon-graph.png` và tạo bản `colon-graph.webp` tối ưu để hiển thị. Bấm ảnh nhỏ để xem PNG gốc. Cả 5 bài hiện đã dùng ảnh thật.
